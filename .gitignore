@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.sqlite3
+app_backup*.py
+app_before_*.py
+menuora_backup*.db
+upgrade_*.py
+.env
+static/uploads/*
+!static/uploads/.gitkeep
